@@ -119,6 +119,17 @@ STREAMS = [
         "origin": "https://viju.ru",
         "user_agent": DEFAULT_USER_AGENT,
     },
+    {
+        "name": "Twitch MIG TVR",
+        "group": "Twitch",
+        "tvg_id": "twitch.migtvr",
+        "tvg_logo": "",
+        "url": "https://www.twitch.tv/migtvr",
+        "output": "stream8.m3u8",
+        "referer": "https://www.twitch.tv/migtvr",
+        "origin": "https://www.twitch.tv",
+        "user_agent": DEFAULT_USER_AGENT,
+    },
 ]
 
 
